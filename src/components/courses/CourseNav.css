@@ -1,0 +1,45 @@
+.course-nav {
+  padding: 1.25rem;
+  background: color-mix(in srgb, var(--color-surface-alt) 58%, white);
+  border: 1px solid color-mix(in srgb, var(--color-primary) 8%, transparent);
+  border-radius: 18px;
+}
+
+.course-nav__label {
+  margin: 0 0 var(--space-3);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  font-weight: 700;
+}
+
+.course-nav ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.course-nav__item {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 0.55rem 0.65rem;
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--color-text);
+}
+
+.course-nav__item:hover,
+.course-nav__item.is-active {
+  background: color-mix(in srgb, var(--color-primary) 10%, white);
+  color: var(--color-primary);
+}
+
+.course-nav__item.is-active {
+  font-weight: 700;
+}

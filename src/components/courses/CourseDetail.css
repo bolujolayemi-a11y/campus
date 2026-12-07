@@ -1,0 +1,44 @@
+.course-detail {
+  display: grid;
+  grid-template-columns: minmax(13rem, 16rem) 1fr;
+  gap: 1.25rem;
+}
+
+.course-detail__content {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.course-detail__content h2 {
+  margin: 0.35rem 0 0.75rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.course-detail__content > .muted {
+  margin: 0;
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.course-detail__module {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, transparent);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--color-accent) 5%, white);
+}
+
+.course-detail__module h3 {
+  margin: 0 0 0.5rem;
+}
+
+.course-detail__module p {
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .course-detail {
+    grid-template-columns: 1fr;
+  }
+}

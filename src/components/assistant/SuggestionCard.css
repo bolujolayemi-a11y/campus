@@ -1,0 +1,28 @@
+.suggestion-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 9%, transparent);
+  border-radius: 14px;
+  background: white;
+  box-shadow: none;
+}
+
+.suggestion-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.suggestion-card input,
+.suggestion-card textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 9px;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 16%, transparent);
+  background: color-mix(in srgb, var(--color-surface) 40%, white);
+  font-weight: 400;
+}

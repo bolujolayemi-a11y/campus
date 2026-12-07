@@ -1,0 +1,278 @@
+.campus-guide {
+  position: fixed;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: 1.25rem;
+  z-index: 30;
+  font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+}
+
+.campus-guide__launcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 3.5rem;
+  padding: 0.65rem 1rem 0.65rem 0.7rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #343ebc, #7047c8);
+  box-shadow: 0 10px 28px rgba(49, 49, 142, 0.3);
+  color: white;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.campus-guide__launcher:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(49, 49, 142, 0.36);
+}
+
+.campus-guide__launcher-icon {
+  display: grid;
+  width: 2.2rem;
+  height: 2.2rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 1.1rem;
+}
+
+.campus-guide__panel {
+  position: absolute;
+  right: 0;
+  bottom: 4.25rem;
+  display: flex;
+  width: min(25rem, calc(100vw - 2rem));
+  max-height: min(42rem, calc(100vh - 7rem));
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e4e6f4;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 22px 65px rgba(32, 34, 58, 0.2);
+  animation: campus-guide-enter 180ms ease-out both;
+}
+
+.campus-guide__header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1rem 1.1rem;
+  background: linear-gradient(120deg, #343ebc, #7047c8);
+  color: white;
+}
+
+.campus-guide__avatar {
+  display: grid;
+  width: 2.4rem;
+  height: 2.4rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 1.2rem;
+}
+
+.campus-guide__header > div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.campus-guide__header strong {
+  font-size: 0.9rem;
+}
+
+.campus-guide__header > div > span {
+  margin-top: 0.15rem;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.75rem;
+}
+
+.campus-guide__close {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  margin-left: auto;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.13);
+  color: white;
+  cursor: pointer;
+  font-size: 1.25rem;
+}
+
+.campus-guide__choose {
+  overflow: auto;
+  padding: 1.25rem;
+}
+
+.campus-guide__eyebrow {
+  margin: 0;
+  color: #4454e8;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.campus-guide__choose h2 {
+  margin: 0.35rem 0 0;
+  color: #20223a;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: -0.035em;
+}
+
+.campus-guide__choose > p:not(.campus-guide__eyebrow) {
+  margin: 0.4rem 0 1rem;
+  color: #6f718c;
+  font-size: 0.84rem;
+}
+
+.campus-guide__campuses {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.campus-guide__campuses > button {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #e6e7f2;
+  border-radius: 12px;
+  background: #fff;
+  color: #20223a;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.campus-guide__campuses > button:hover {
+  border-color: #9ba3ee;
+  background: #f7f7ff;
+}
+
+.campus-guide__campuses img {
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.campus-guide__campuses button > span:nth-child(2) {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.campus-guide__campuses strong {
+  font-size: 0.8rem;
+}
+
+.campus-guide__campuses button > span:nth-child(2) > span {
+  margin-top: 0.12rem;
+  color: #6f718c;
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.campus-guide__arrow {
+  margin-left: auto;
+  color: #4454e8;
+}
+
+.campus-guide__body {
+  overflow: auto;
+  padding: 1rem;
+}
+
+.campus-guide__campus-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+  color: #6f718c;
+  font-size: 0.75rem;
+}
+
+.campus-guide__campus-row button {
+  padding: 0.25rem 0;
+  border: 0;
+  background: transparent;
+  color: #4454e8;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.campus-guide__body .assistant-panel {
+  gap: 0.8rem;
+}
+
+.campus-guide__body .assistant-panel__query {
+  gap: 0.4rem;
+  font-size: 0.84rem;
+}
+
+.campus-guide__body .assistant-panel__query textarea {
+  min-height: 5rem;
+  padding: 0.7rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.campus-guide__body .assistant-panel__hint {
+  font-size: 0.76rem;
+}
+
+.campus-guide__body .assistant-panel__prompt {
+  font-size: 0.72rem;
+}
+
+.campus-guide__body .assistant-panel__submit-row {
+  margin-top: 0.2rem;
+}
+
+.campus-guide__body .assistant-panel__submit-row .btn {
+  min-height: 2.6rem;
+}
+
+@keyframes campus-guide-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 520px) {
+  .campus-guide {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
+  .campus-guide__panel {
+    position: fixed;
+    right: 0.5rem;
+    bottom: 4.6rem;
+    width: calc(100vw - 1rem);
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .campus-guide__panel {
+    animation: none;
+  }
+}

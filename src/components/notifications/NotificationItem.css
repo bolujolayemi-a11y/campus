@@ -1,0 +1,34 @@
+.notif-item {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--color-white) 94%, var(--color-surface));
+  border: 1px solid color-mix(in srgb, var(--color-primary) 9%, transparent);
+  box-shadow: 0 8px 24px rgba(44, 49, 112, 0.04);
+}
+
+.notif-item.is-read {
+  background: color-mix(in srgb, var(--color-surface-alt) 35%, white);
+}
+
+.notif-item h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+.notif-item p {
+  margin: 0 0 0.65rem;
+}
+
+.notif-item time {
+  font-size: 0.85rem;
+}
+
+@media (max-width: 560px) {
+  .notif-item {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,11 @@
+.empty-state {
+  padding: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+  border: 1px dashed color-mix(in srgb, var(--color-primary) 25%, transparent);
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--color-surface-alt) 45%, white);
+}
+
+.empty-state h3 {
+  margin: 0 0 var(--space-2);
+}

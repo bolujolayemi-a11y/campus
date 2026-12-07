@@ -1,0 +1,17 @@
+.notif-centre__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.notif-centre > .row {
+  justify-content: space-between;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--color-primary) 5%, white);
+}
+
+.notif-centre > .row p {
+  margin: 0;
+  font-weight: 600;
+}
