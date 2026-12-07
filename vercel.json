@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/t/:tenantId",
+      "destination": "/"
+    },
+    {
+      "source": "/t/:tenantId/:path*",
+      "destination": "/"
+    },
+    {
+      "source": "/login",
+      "destination": "/"
+    },
+    {
+      "source": "/signup",
+      "destination": "/"
+    },
+    {
+      "source": "/unauthorized",
+      "destination": "/"
+    }
+  ]
+}

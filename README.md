@@ -1,6 +1,6 @@
 # Campus
 
-**Live demo:** Not published yet.
+**Live demo:** https://campus-one-rust.vercel.app/
 
 Campus is a multi-tenant learning portal prototype for two fictional institutions. It demonstrates tenant-specific branding, role-based dashboards, course and notification views, and an assistant that guides users to approved campus services.
 
@@ -112,15 +112,6 @@ The login screen lists the available sample users for each campus and role.
 | `npm run test:watch` | Run tests in watch mode |
 | `npm run lint` | Run oxlint |
 
-## Submission materials
-
-- [ ] Add the deployed application URL to the top of this README.
-- [ ] Add responsive screenshots (mobile, tablet, desktop) to `Screenshots/`.
-- [ ] Add a link to a colour palette covering both campus themes.
-- [ ] Add a direct presentation PDF link (not Google Drive).
-- [ ] Add a 3–5 minute demo video link.
-- [ ] Complete an AI reflection describing what was built, where AI assisted, and how the output was verified.
-- [ ] Confirm that only synthetic data is included and no API keys are committed.
 
 ## Repository layout
 
